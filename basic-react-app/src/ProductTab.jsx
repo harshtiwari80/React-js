@@ -1,14 +1,20 @@
 import Product from "./Product.jsx";
 
 function ProductTab() {
-  let options = ["hi-tech", "durable", "fast"];
-  // let options2 = { a: "hi-tech", b: "durable", c: "fast"};
+  let styles = {
+    display: "flex",
+    flexWrap: "wrap",
+    justifyContent: "center",
+    alignItems : "center"
+  };
+
     return (
-      <>
-        <Product title = "Phone" price = {30000} features={options}  />
-        {/* <Product title = "Laptop" price = {50000} />
-        <Product title = "Pen" price = {10} /> */}
-      </>
+      <div style={styles}>
+        <Product title= "Logitech MX Master" idx = {0} />
+        <Product title= "Apple Pencil (2nd Gen)" idx = {1} />
+        <Product title= "Zebronics Zeb-Transformer" idx = {2} />
+        <Product title= "Petonics Tod 23" idx = {3} />
+      </div>
     );
 }
 
